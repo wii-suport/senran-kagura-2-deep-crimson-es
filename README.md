@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Parche de traducción al español en fase Beta (LayeredFS) para Nintendo 3DS y emuladores</b><br>
-  Versión: <code>v0.9-beta</code> · Región: <b>Europa (<code>0004000000165800</code>)</b> · <b>19 archivos / 11,631 líneas traducidas</b>
+  Versión: <code>v0.9.2-beta</code> · Región: <b>Europa (<code>0004000000165800</code>)</b> · <b>23 archivos / 11,631 líneas + gráficos del menú en español</b>
 </p>
 
 > [!NOTE]
@@ -16,8 +16,9 @@
 
 ## ¿Qué incluye esta Beta?
 
-El parche cubre los **19 archivos principales de texto** del `romfs` (**11,631 líneas traducidas**):
+El parche cubre los **19 archivos principales de texto** (**11,631 líneas traducidas**) + los **6 íconos gráficos del menú principal**:
 
+- **Gráficos de pantalla de título, carga y menú principal** *(Nuevo Juego, Continuar, Cargando, Misión, En línea, Vestidor, Ajustes, Galería, Récords)*: `/layout/titlelyt.arc`, `/layout/cmnlyt.arc`, `/layout/menu_cmnlyt.arc`, `/layout/menu_ex.arc`
 - **Historia principal:** `/script/adv/adv_text.cat`
 - **Menús, misiones, armas, técnicas, tienda y descripciones:** `/text/text.cat`
 - **Tutoriales** *(64 títulos + 83 explicaciones)*: `/layout/tutorial.cat`
@@ -26,7 +27,6 @@ El parche cubre los **19 archivos principales de texto** del `romfs` (**11,631 l
 - **Subtítulos de voces, jefes y escenas 3D en tiempo real:** `/text/jimaku.cat`, `/text/JimakuLinkData2.cat` y los **11** archivos `/script/adv/demo_*.cat` *(incluido `demo_op.cat`)*
 
 ### ¿Qué NO está traducido?
-- Los **6 íconos grandes del menú** (*Mission, Online, Dressing Rm., Settings, Library, Records*), ya que no son texto sino imágenes dibujadas.
 - Los **3 videos cortos pre-renderizados** (`.moflex`), donde el texto forma parte de la imagen del video.
 
 ---
